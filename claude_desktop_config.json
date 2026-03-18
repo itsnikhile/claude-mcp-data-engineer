@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "data-engineer": {
+      "command": "python",
+      "args": ["-m", "src.server"],
+      "cwd": "/path/to/claude-mcp-data-engineer"
+    }
+  }
+}
