@@ -1,15 +1,18 @@
 [project]
 name = "claude-mcp-data-engineer"
-version = "0.1.0"
-description = "A Claude MCP server with data engineering tools — SQL formatting, DDL generation, CSV analysis, dbt model generation, and more."
+version = "0.2.0"
+description = "A Claude MCP server with 7 data engineering tools: SQL formatting, DDL generation, CSV analysis, dbt model generation, Snowflake DDL, pipeline config validation, and ETL lineage summaries."
 readme = "README.md"
 requires-python = ">=3.10"
+authors = [
+    { name = "Nikhil E" },
+]
 dependencies = [
-    "mcp[cli]>=1.0.0",
+    "mcp[cli]>=1.0,<2",
 ]
 
 [project.scripts]
-mcp-data-engineer = "src.server:mcp"
+mcp-data-engineer = "src.server:main"
 
 [build-system]
 requires = ["hatchling"]
